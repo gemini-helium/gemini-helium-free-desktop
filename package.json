@@ -1,0 +1,9 @@
+{
+  "name": "gemini-helium-desktop",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "TypeScript desktop workspace router for Google DeepMind Gemini Helium",
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  }
+}
